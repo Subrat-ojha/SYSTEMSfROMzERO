@@ -1,0 +1,984 @@
+{
+ "videos": [
+  {
+   "slug": "kafka-log",
+   "scene": "scenes/kafka_log.py:KafkaLog",
+   "lesson": "msg-02",
+   "section": 0,
+   "title": "Reading deletes nothing: the log and a bookmark for each reader"
+  },
+  {
+   "slug": "net-encapsulation",
+   "scene": "scenes/net_encapsulation.py:NetEncapsulation",
+   "lesson": "net-01",
+   "section": 1,
+   "title": "Envelopes inside envelopes: how one request is wrapped and read"
+  },
+  {
+   "slug": "tcp-handshake",
+   "scene": "scenes/tcp_handshake.py:TcpHandshake",
+   "lesson": "net-07",
+   "section": 0,
+   "title": "How a TCP connection opens: three messages and two random numbers"
+  },
+  {
+   "slug": "dns-resolution",
+   "scene": "scenes/dns_resolution.py:DnsResolution",
+   "lesson": "net-09",
+   "section": 1,
+   "title": "Who does the asking: one DNS question, three servers"
+  },
+  {
+   "slug": "syscall",
+   "scene": "scenes/syscall.py:Syscall",
+   "lesson": "os-01",
+   "section": 2,
+   "title": "How one print crosses into the kernel and back"
+  },
+  {
+   "slug": "page-fault",
+   "scene": "scenes/page_fault.py:PageFault",
+   "lesson": "os-06",
+   "section": 0,
+   "title": "Same address, different rooms: virtual addresses and the page table"
+  },
+  {
+   "slug": "consistent-hashing",
+   "scene": "scenes/consistent_hashing.py:ConsistentHashing",
+   "lesson": "shard-02",
+   "section": 0,
+   "title": "Consistent hashing: a ring, and many tokens per machine"
+  },
+  {
+   "slug": "quorums",
+   "scene": "scenes/quorums.py:Quorums",
+   "lesson": "repl-07",
+   "section": 1,
+   "title": "What did OK mean? Counting copies with R + W > N"
+  },
+  {
+   "slug": "kafka-isr",
+   "scene": "scenes/kafka_isr.py:KafkaISR",
+   "lesson": "msg-04",
+   "section": 0,
+   "title": "When is a payment safe? Replicas, the ISR and the high watermark"
+  },
+  {
+   "slug": "kafka-rebalance",
+   "scene": "scenes/kafka_rebalance.py:KafkaRebalance",
+   "lesson": "msg-08",
+   "section": 1,
+   "title": "A rebalance, and the handover that keeps the bookmark"
+  },
+  {
+   "slug": "hash-join",
+   "scene": "scenes/hash_join.py:HashJoin",
+   "lesson": "sql-03",
+   "section": 3,
+   "title": "Does the database run the loop?"
+  },
+  {
+   "slug": "write-skew",
+   "scene": "scenes/write_skew.py:WriteSkew",
+   "lesson": "txn-01",
+   "section": 3,
+   "title": "Both checked, both paid: how Ivy goes below zero"
+  },
+  {
+   "slug": "btree-split",
+   "scene": "scenes/btree_split.py:BTreeSplit",
+   "lesson": "store-04",
+   "section": 2,
+   "title": "A full page splits, and the tree grows at the top"
+  },
+  {
+   "slug": "lsm-tree",
+   "scene": "scenes/lsm_tree.py:LsmTree",
+   "lesson": "store-05",
+   "section": 1,
+   "title": "Two answers on disk: which one wins?"
+  },
+  {
+   "slug": "mvcc",
+   "scene": "scenes/mvcc.py:Mvcc",
+   "lesson": "txn-04",
+   "section": 0,
+   "title": "Counting while people pay: keep the old row"
+  },
+  {
+   "slug": "redis-event-loop",
+   "scene": "scenes/redis_event_loop.py:RedisEventLoop",
+   "lesson": "cache-02",
+   "section": 1,
+   "title": "One clerk for every window: how Redis runs each command"
+  },
+  {
+   "slug": "fencing-tokens",
+   "scene": "scenes/fencing_tokens.py:FencingTokens",
+   "lesson": "dist-05",
+   "section": 3,
+   "title": "A ticket the late holder can't use: fencing tokens"
+  },
+  {
+   "slug": "mapreduce",
+   "scene": "scenes/mapreduce.py:MapReduce",
+   "lesson": "batch-03",
+   "section": 1,
+   "title": "One owner per key: how MapReduce counts across machines"
+  },
+  {
+   "slug": "iceberg-snapshots",
+   "scene": "scenes/iceberg_snapshots.py:IcebergSnapshots",
+   "lesson": "batch-11",
+   "section": 1,
+   "title": "A new board without repainting: Iceberg's tree of files"
+  },
+  {
+   "slug": "mongo-sharding",
+   "scene": "scenes/mongo_sharding.py:MongoSharding",
+   "lesson": "shard-07",
+   "section": 2,
+   "title": "A board by the door: how MongoDB finds the shard that holds a payment"
+  },
+  {
+   "slug": "pg-replication",
+   "scene": "scenes/pg_replication.py:PgReplication",
+   "lesson": "repl-04",
+   "section": 0,
+   "title": "A copy that never stops recovering: how a PostgreSQL standby follows"
+  },
+  {
+   "slug": "cassandra-gossip",
+   "scene": "scenes/cassandra_gossip.py:CassandraGossip",
+   "lesson": "shard-05",
+   "section": 2,
+   "title": "Nobody in charge: how Cassandra nodes spread news by gossip"
+  },
+  {
+   "slug": "cassandra-join",
+   "scene": "scenes/cassandra_join.py:CassandraJoin",
+   "lesson": "shard-06",
+   "section": 2,
+   "title": "A new node joins, and nobody shreds: bootstrap, streaming and cleanup"
+  },
+  {
+   "slug": "tail-fanout",
+   "scene": "scenes/tail_fanout.py:TailFanout",
+   "lesson": "found-02",
+   "section": 3,
+   "title": "Waiting for a hundred answers: fan-out, the tail and hedged requests"
+  },
+  {
+   "slug": "home-timeline",
+   "scene": "scenes/home_timeline.py:HomeTimeline",
+   "lesson": "found-04",
+   "section": 2,
+   "title": "One post, 31 million writes: building the home timeline in advance"
+  },
+  {
+   "slug": "stale-set",
+   "scene": "scenes/stale_set.py:StaleSet",
+   "lesson": "cache-07",
+   "section": 1,
+   "title": "How did the old name get back? The stale set and the lease"
+  },
+  {
+   "slug": "two-phase-commit",
+   "scene": "scenes/two_phase_commit.py:TwoPhaseCommit",
+   "lesson": "txn-07",
+   "section": 1,
+   "title": "Everyone promises, then one line decides"
+  },
+  {
+   "slug": "multi-leader",
+   "scene": "scenes/multi_leader.py:MultiLeader",
+   "lesson": "repl-05",
+   "section": 1,
+   "title": "The update that arrived first: three leaders, two answers"
+  },
+  {
+   "slug": "async-failover",
+   "scene": "scenes/async_failover.py:AsyncFailover",
+   "lesson": "repl-01",
+   "section": 1,
+   "title": "When the leader says OK, and what a crash loses"
+  },
+  {
+   "slug": "replica-lag",
+   "scene": "scenes/replica_lag.py:ReplicaLag",
+   "lesson": "repl-03",
+   "section": 1,
+   "title": "Where did my refund go? Carry the position of your last write"
+  },
+  {
+   "slug": "partial-failure",
+   "scene": "scenes/partial_failure.py:PartialFailure",
+   "lesson": "dist-01",
+   "section": 0,
+   "title": "No reply: did it happen? Six ways to hear nothing"
+  },
+  {
+   "slug": "clock-skew",
+   "scene": "scenes/clock_skew.py:ClockSkew",
+   "lesson": "dist-03",
+   "section": 2,
+   "title": "The refund that came second, and the clock that threw it away"
+  },
+  {
+   "slug": "durable-replay",
+   "scene": "scenes/durable_replay.py:DurableReplay",
+   "lesson": "enc-05",
+   "section": 2,
+   "title": "Write every step down, then replay"
+  },
+  {
+   "slug": "linearizability",
+   "scene": "scenes/linearizability.py:Linearizability",
+   "lesson": "cons-02",
+   "section": 0,
+   "title": "One copy, one timeline: what linearizable demands"
+  },
+  {
+   "slug": "paxos",
+   "scene": "scenes/paxos.py:Paxos",
+   "lesson": "cons-03",
+   "section": 3,
+   "title": "Two majorities always share someone"
+  },
+  {
+   "slug": "dual-writes",
+   "scene": "scenes/dual_writes.py:DualWrites",
+   "lesson": "stream-01",
+   "section": 0,
+   "title": "Two writes, both succeed, still wrong"
+  },
+  {
+   "slug": "watermarks",
+   "scene": "scenes/watermarks.py:Watermarks",
+   "lesson": "stream-04",
+   "section": 2,
+   "title": "When is a minute's count final? Watermarks and grace"
+  },
+  {
+   "slug": "end-to-end",
+   "scene": "scenes/end_to_end.py:EndToEnd",
+   "lesson": "derive-03",
+   "section": 2,
+   "title": "Four careful guards, and the money moved twice"
+  },
+  {
+   "slug": "graph-hops",
+   "scene": "scenes/graph_hops.py:GraphHops",
+   "lesson": "model-08",
+   "section": 0,
+   "title": "Follow the strings"
+  },
+  {
+   "slug": "wal-recovery",
+   "scene": "scenes/wal_recovery.py:WalRecovery",
+   "lesson": "store-06",
+   "section": 2,
+   "title": "Rebuilt from the log: what a database does after a crash"
+  },
+  {
+   "slug": "raft",
+   "scene": "scenes/raft.py:Raft",
+   "lesson": "cons-04",
+   "section": 1,
+   "title": "One chair per term: how five servers choose a leader"
+  },
+  {
+   "slug": "shuffle-join",
+   "scene": "scenes/shuffle_join.py:ShuffleJoin",
+   "lesson": "batch-07",
+   "section": 4,
+   "title": "Where did nineteen minutes go? Shuffle both sides or broadcast the small one"
+  },
+  {
+   "slug": "queue-redelivery",
+   "scene": "scenes/queue_redelivery.py:QueueRedelivery",
+   "lesson": "msg-01",
+   "section": 2,
+   "title": "When can the slip go in the bin? Acks, redelivery and the order of the work"
+  },
+  {
+   "slug": "barrier-snapshots",
+   "scene": "scenes/barrier_snapshots.py:BarrierSnapshots",
+   "lesson": "stream-07",
+   "section": 1,
+   "title": "A coloured card in each shoebox: snapshotting a program that never stops"
+  },
+  {
+   "slug": "derived-data",
+   "scene": "scenes/derived_data.py:DerivedData",
+   "lesson": "found-01",
+   "section": 1,
+   "title": "Which number is true? Trust the record, rebuild the copy"
+  },
+  {
+   "slug": "window-functions",
+   "scene": "scenes/window_functions.py:WindowFunctions",
+   "lesson": "sql-06",
+   "section": 0,
+   "title": "Every row keeps its place: window functions"
+  },
+  {
+   "slug": "protobuf-wire",
+   "scene": "scenes/protobuf_wire.py:ProtobufWire",
+   "lesson": "enc-02",
+   "section": 0,
+   "title": "Numbers instead of names: how Protobuf writes a payment in 42 bytes"
+  },
+  {
+   "slug": "cache-stampede",
+   "scene": "scenes/cache_stampede.py:CacheStampede",
+   "lesson": "cache-06",
+   "section": 3,
+   "title": "A hundred customers, one loaf: stopping a cache stampede"
+  },
+  {
+   "slug": "external-sort",
+   "scene": "scenes/external_sort.py:ExternalSort",
+   "lesson": "batch-02",
+   "section": 3,
+   "title": "An armful at a time: sorting more than fits in memory"
+  },
+  {
+   "slug": "unique-log",
+   "scene": "scenes/unique_log.py:UniqueLog",
+   "lesson": "derive-04",
+   "section": 0,
+   "title": "Who gets @ana? One decider per handle"
+  },
+  {
+   "slug": "retry-storm",
+   "scene": "scenes/retry_storm.py:RetryStorm",
+   "lesson": "found-03",
+   "section": 3,
+   "title": "Five seconds slow, a minute down: retry storms and the retry budget"
+  },
+  {
+   "slug": "logical-clocks",
+   "scene": "scenes/logical_clocks.py:LogicalClocks",
+   "lesson": "dist-06",
+   "section": 1,
+   "title": "Count, don't read the clock: Lamport timestamps"
+  },
+  {
+   "slug": "ssi",
+   "scene": "scenes/ssi.py:SSI",
+   "lesson": "txn-05",
+   "section": 3,
+   "title": "Fifty dollars overdrawn: serializable snapshot isolation"
+  },
+  {
+   "slug": "kafka-transactions",
+   "scene": "scenes/kafka_transactions.py:KafkaTransactions",
+   "lesson": "msg-10",
+   "section": 1,
+   "title": "Ink the whole batch, or none of it"
+  },
+  {
+   "slug": "stream-table-join",
+   "scene": "scenes/stream_table_join.py:StreamTableJoin",
+   "lesson": "stream-06",
+   "section": 1,
+   "title": "Gold one week, silver the next: join with the tier as it was"
+  },
+  {
+   "slug": "rebalancing",
+   "scene": "scenes/rebalancing.py:Rebalancing",
+   "lesson": "shard-03",
+   "section": 1,
+   "title": "One new machine, one share: fixed partitions moved whole"
+  },
+  {
+   "slug": "replication-logs",
+   "scene": "scenes/replication_logs.py:ReplicationLogs",
+   "lesson": "repl-02",
+   "section": 0,
+   "title": "Send the instruction, or the result?"
+  },
+  {
+   "slug": "version-vectors",
+   "scene": "scenes/version_vectors.py:VersionVectors",
+   "lesson": "repl-08",
+   "section": 2,
+   "title": "Which list should win? Version vectors and siblings"
+  },
+  {
+   "slug": "consumer-offsets",
+   "scene": "scenes/consumer_offsets.py:ConsumerOffsets",
+   "lesson": "msg-07",
+   "section": 2,
+   "title": "Commit before or after the work: what a restart repeats or loses"
+  },
+  {
+   "slug": "leader-election",
+   "scene": "scenes/leader_election.py:LeaderElection",
+   "lesson": "cons-05",
+   "section": 3,
+   "title": "The counter that says no: fencing a leader that froze"
+  },
+  {
+   "slug": "consistency-models",
+   "scene": "scenes/consistency_models.py:ConsistencyModels",
+   "lesson": "cons-01",
+   "section": 1,
+   "title": "What may a read return? A ladder of promises"
+  },
+  {
+   "slug": "failure-detection",
+   "scene": "scenes/failure_detection.py:FailureDetection",
+   "lesson": "dist-02",
+   "section": 0,
+   "title": "Slow or dead: how long to wait before you call it"
+  },
+  {
+   "slug": "log-store",
+   "scene": "scenes/log_store.py:LogStore",
+   "lesson": "store-01",
+   "section": 1,
+   "title": "Find one payment fast: append to a file, keep a map in memory"
+  },
+  {
+   "slug": "buffer-pool",
+   "scene": "scenes/buffer_pool.py:BufferPool",
+   "lesson": "store-03",
+   "section": 0,
+   "title": "The buffer pool: a desk with four places"
+  },
+  {
+   "slug": "index-scan",
+   "scene": "scenes/index_scan.py:IndexScan",
+   "lesson": "store-07",
+   "section": 0,
+   "title": "17 pages instead of 23,818"
+  },
+  {
+   "slug": "page-cache-fsync",
+   "scene": "scenes/page_cache_fsync.py:PageCacheFsync",
+   "lesson": "os-09",
+   "section": 1,
+   "title": "Done, but not on the disk: the page cache and writeback"
+  },
+  {
+   "slug": "lost-update",
+   "scene": "scenes/lost_update.py:LostUpdate",
+   "lesson": "txn-02",
+   "section": 0,
+   "title": "Where did ten dollars go? Lost updates"
+  },
+  {
+   "slug": "phantoms",
+   "scene": "scenes/phantoms.py:Phantoms",
+   "lesson": "txn-03",
+   "section": 1,
+   "title": "Booked twice: the row you can't lock"
+  },
+  {
+   "slug": "tcp-congestion",
+   "scene": "scenes/tcp_congestion.py:TcpCongestion",
+   "lesson": "net-08",
+   "section": 2,
+   "title": "How TCP feels for a speed limit nobody tells it"
+  },
+  {
+   "slug": "cache-eviction",
+   "scene": "scenes/cache_eviction.py:CacheEviction",
+   "lesson": "cache-05",
+   "section": 3,
+   "title": "A scan that empties the shelf: LRU and SIEVE"
+  },
+  {
+   "slug": "range-vs-hash",
+   "scene": "scenes/range_vs_hash.py:RangeVsHash",
+   "lesson": "shard-01",
+   "section": 1,
+   "title": "Key ranges: why new payments pile onto the last shard"
+  },
+  {
+   "slug": "secondary-indexes",
+   "scene": "scenes/secondary_indexes.py:SecondaryIndexes",
+   "lesson": "shard-04",
+   "section": 0,
+   "title": "Why more shards made the fraud check slower: the local index"
+  },
+  {
+   "slug": "parquet-pushdown",
+   "scene": "scenes/parquet_pushdown.py:ParquetPushdown",
+   "lesson": "batch-05",
+   "section": 2,
+   "title": "A label on every box: how a Parquet reader skips rows"
+  },
+  {
+   "slug": "spark-stages",
+   "scene": "scenes/spark_stages.py:SparkStages",
+   "lesson": "batch-06",
+   "section": 2,
+   "title": "Everything meets at the pass: Spark jobs, stages and tasks"
+  },
+  {
+   "slug": "event-sourcing",
+   "scene": "scenes/event_sourcing.py:EventSourcing",
+   "lesson": "stream-03",
+   "section": 0,
+   "title": "Why is my balance 20.00? Keep the list, work out the number"
+  },
+  {
+   "slug": "ktable-state",
+   "scene": "scenes/ktable_state.py:KTableState",
+   "lesson": "stream-05",
+   "section": 1,
+   "title": "The box of cards and the notebook: where a Kafka Streams table lives"
+  },
+  {
+   "slug": "kappa-reprocessing",
+   "scene": "scenes/kappa_reprocessing.py:KappaReprocessing",
+   "lesson": "derive-01",
+   "section": 3,
+   "title": "Redo a month without a hole"
+  },
+  {
+   "slug": "merkle-audit",
+   "scene": "scenes/merkle_audit.py:MerkleAudit",
+   "lesson": "derive-05",
+   "section": 2,
+   "title": "One bad row in fifty million: a tree of hashes finds it"
+  },
+  {
+   "slug": "expand-contract",
+   "scene": "scenes/expand_contract.py:ExpandContract",
+   "lesson": "enc-03",
+   "section": 3,
+   "title": "A new bridge beside the old one: changing a column while two versions run"
+  },
+  {
+   "slug": "process-pause",
+   "scene": "scenes/process_pause.py:ProcessPause",
+   "lesson": "dist-04",
+   "section": 0,
+   "title": "Frozen between the check and the write"
+  },
+  {
+   "slug": "volcano-vs-vector",
+   "scene": "scenes/volcano_vs_vector.py:VolcanoVsVector",
+   "lesson": "store-09",
+   "section": 3,
+   "title": "A crate per trip: why batches are seven times faster"
+  },
+  {
+   "slug": "join-order",
+   "scene": "scenes/join_order.py:JoinOrder",
+   "lesson": "store-10",
+   "section": 3,
+   "title": "The right route for the wrong traffic"
+  },
+  {
+   "slug": "column-compression",
+   "scene": "scenes/column_compression.py:ColumnCompression",
+   "lesson": "store-11",
+   "section": 1,
+   "title": "Four currencies, a million rows: how one column squeezes small"
+  },
+  {
+   "slug": "view-maintenance",
+   "scene": "scenes/view_maintenance.py:ViewMaintenance",
+   "lesson": "store-12",
+   "section": 2,
+   "title": "The refunded tea: keeping a stored answer right, one change at a time"
+  },
+  {
+   "slug": "skew-aqe",
+   "scene": "scenes/skew_aqe.py:SkewAqe",
+   "lesson": "batch-08",
+   "section": 2,
+   "title": "One trolley holds up the shop: skew, AQE's split and salting"
+  },
+  {
+   "slug": "iceberg-deletes",
+   "scene": "scenes/iceberg_deletes.py:IcebergDeletes",
+   "lesson": "batch-12",
+   "section": 0,
+   "title": "30 refunds in ink: copy the page or pin a slip"
+  },
+  {
+   "slug": "tls-handshake",
+   "scene": "scenes/tls_handshake.py:TlsHandshake",
+   "lesson": "net-10",
+   "section": 2,
+   "title": "The TLS 1.3 handshake: two open hellos, then everything locked"
+  },
+  {
+   "slug": "http-versions",
+   "scene": "scenes/http_versions.py:HttpVersions",
+   "lesson": "net-11",
+   "section": 2,
+   "title": "One lost packet makes every HTTP/2 request wait"
+  },
+  {
+   "slug": "nat",
+   "scene": "scenes/nat.py:Nat",
+   "lesson": "net-03",
+   "section": 2,
+   "title": "One address, many computers: how NAT shares it"
+  },
+  {
+   "slug": "lb-retries",
+   "scene": "scenes/lb_retries.py:LbRetries",
+   "lesson": "net-12",
+   "section": 2,
+   "title": "Retry only what's safe, and at a random time"
+  },
+  {
+   "slug": "fork-exec",
+   "scene": "scenes/fork_exec.py:ForkExec",
+   "lesson": "os-02",
+   "section": 1,
+   "title": "How a shell starts a program: fork, exec and wait"
+  },
+  {
+   "slug": "epoll",
+   "scene": "scenes/epoll.py:Epoll",
+   "lesson": "os-11",
+   "section": 1,
+   "title": "One waiter, a bell on every table: how epoll waits"
+  },
+  {
+   "slug": "cow-oom",
+   "scene": "scenes/cow_oom.py:CowOom",
+   "lesson": "os-07",
+   "section": 0,
+   "title": "How fork copies 512 MB without copying it"
+  },
+  {
+   "slug": "namespaces-cgroups",
+   "scene": "scenes/namespaces_cgroups.py:NamespacesCgroups",
+   "lesson": "os-12",
+   "section": 0,
+   "title": "A container is a process on a shared kernel"
+  },
+  {
+   "slug": "hit-ratio",
+   "scene": "scenes/hit_ratio.py:HitRatio",
+   "lesson": "cache-01",
+   "section": 2,
+   "title": "Nine points, or ten times? Count the misses"
+  },
+  {
+   "slug": "access-patterns",
+   "scene": "scenes/access_patterns.py:AccessPatterns",
+   "lesson": "model-02",
+   "section": 1,
+   "title": "Why did the bigger store say no?"
+  },
+  {
+   "slug": "wide-column",
+   "scene": "scenes/wide_column.py:WideColumn",
+   "lesson": "model-05",
+   "section": 0,
+   "title": "One drawer per account"
+  },
+  {
+   "slug": "embed-vs-reference",
+   "scene": "scenes/embed_vs_reference.py:EmbedVsReference",
+   "lesson": "model-06",
+   "section": 0,
+   "title": "Two tills, one receipt"
+  },
+  {
+   "slug": "normalization",
+   "scene": "scenes/normalization.py:Normalization",
+   "lesson": "sql-02",
+   "section": 0,
+   "title": "One fact, many copies"
+  },
+  {
+   "slug": "group-by-rollup",
+   "scene": "scenes/group_by_rollup.py:GroupByRollup",
+   "lesson": "sql-04",
+   "section": 0,
+   "title": "One line per shop"
+  },
+  {
+   "slug": "gaps-islands",
+   "scene": "scenes/gaps_islands.py:GapsIslands",
+   "lesson": "sql-07",
+   "section": 3,
+   "title": "Three failures in a row? Number twice and subtract"
+  },
+  {
+   "slug": "keyset-pagination",
+   "scene": "scenes/keyset_pagination.py:KeysetPagination",
+   "lesson": "sql-08",
+   "section": 3,
+   "title": "Why is page 5,001 slow? OFFSET vs a keyset cursor"
+  },
+  {
+   "slug": "upsert-race",
+   "scene": "scenes/upsert_race.py:UpsertRace",
+   "lesson": "sql-09",
+   "section": 2,
+   "title": "Paid twice for one coffee? Let the unique index decide"
+  },
+  {
+   "slug": "hnsw-search",
+   "scene": "scenes/hnsw_search.py:HnswSearch",
+   "lesson": "store-08",
+   "section": 3,
+   "title": "Nearest by meaning: walking a graph from the top layer down"
+  },
+  {
+   "slug": "token-bucket",
+   "scene": "scenes/token_bucket.py:TokenBucket",
+   "lesson": "cache-08",
+   "section": 2,
+   "title": "A burst, then a steady rate: the token bucket"
+  },
+  {
+   "slug": "rdb-aof",
+   "scene": "scenes/rdb_aof.py:RdbAof",
+   "lesson": "cache-09",
+   "section": 1,
+   "title": "A photo of memory, without stopping: fork and copy-on-write"
+  },
+  {
+   "slug": "cluster-slots",
+   "scene": "scenes/cluster_slots.py:ClusterSlots",
+   "lesson": "cache-10",
+   "section": 1,
+   "title": "Ask the wrong server, and it tells you where to go"
+  },
+  {
+   "slug": "dynamodb-partitions",
+   "scene": "scenes/dynamodb_partitions.py:DynamoDBPartitions",
+   "lesson": "shard-08",
+   "section": 1,
+   "title": "Room in the table, a queue at one window: why DynamoDB refuses a busy key"
+  },
+  {
+   "slug": "query-then-fetch",
+   "scene": "scenes/query_then_fetch.py:QueryThenFetch",
+   "lesson": "shard-09",
+   "section": 2,
+   "title": "Three volumes, one search: why a search asks every shard"
+  },
+  {
+   "slug": "watch-multi",
+   "scene": "scenes/watch_multi.py:WatchMulti",
+   "lesson": "txn-06",
+   "section": 2,
+   "title": "Where did the 30 go? A batch can't decide, WATCH checks"
+  },
+  {
+   "slug": "segments-compaction",
+   "scene": "scenes/segments_compaction.py:SegmentsCompaction",
+   "lesson": "msg-03",
+   "section": 1,
+   "title": "How a log forgets: a chain of files called segments"
+  },
+  {
+   "slug": "keys-partitions",
+   "scene": "scenes/keys_partitions.py:KeysPartitions",
+   "lesson": "msg-05",
+   "section": 0,
+   "title": "Which box gets the payment? Keys, a hash and the order you keep"
+  },
+  {
+   "slug": "idempotent-producer",
+   "scene": "scenes/idempotent_producer.py:IdempotentProducer",
+   "lesson": "msg-06",
+   "section": 3,
+   "title": "A lost answer, a retry, and the idempotent producer"
+  },
+  {
+   "slug": "retry-topics",
+   "scene": "scenes/retry_topics.py:RetryTopics",
+   "lesson": "msg-09",
+   "section": 2,
+   "title": "Wait somewhere else: retry topics for a bank that's down"
+  },
+  {
+   "slug": "redis-streams",
+   "scene": "scenes/redis_streams.py:RedisStreams",
+   "lesson": "msg-12",
+   "section": 2,
+   "title": "Initials on the order board"
+  },
+  {
+   "slug": "hyperloglog",
+   "scene": "scenes/hyperloglog.py:Hyperloglog",
+   "lesson": "cache-04",
+   "section": 1,
+   "title": "Counting cards without a list: a HyperLogLog in 12 KB"
+  },
+  {
+   "slug": "inodes-links",
+   "scene": "scenes/inodes_links.py:InodesLinks",
+   "lesson": "os-10",
+   "section": 0,
+   "title": "A file's name only points to it"
+  },
+  {
+   "slug": "arp",
+   "scene": "scenes/arp.py:Arp",
+   "lesson": "net-02",
+   "section": 2,
+   "title": "Who has 10.10.1.20? ARP asks the whole link"
+  },
+  {
+   "slug": "routing",
+   "scene": "scenes/routing.py:Routing",
+   "lesson": "net-04",
+   "section": 0,
+   "title": "The most specific route wins"
+  },
+  {
+   "slug": "null-logic",
+   "scene": "scenes/null_logic.py:NullLogic",
+   "lesson": "sql-01",
+   "section": 3,
+   "title": "Where did 5 customers go? NULL and WHERE"
+  },
+  {
+   "slug": "correlated-subquery",
+   "scene": "scenes/correlated_subquery.py:CorrelatedSubquery",
+   "lesson": "sql-05",
+   "section": 1,
+   "title": "Thirteen hours for one question"
+  },
+  {
+   "slug": "idempotent-backfill",
+   "scene": "scenes/idempotent_backfill.py:IdempotentBackfill",
+   "lesson": "batch-13",
+   "section": 1,
+   "title": "Every job said fine, and the total doubled"
+  },
+  {
+   "slug": "nosql-transactions",
+   "scene": "scenes/nosql_transactions.py:NosqlTransactions",
+   "lesson": "txn-08",
+   "section": 0,
+   "title": "Why didn't my payment wait its turn?"
+  },
+  {
+   "slug": "crdt-text",
+   "scene": "scenes/crdt_text.py:CrdtText",
+   "lesson": "repl-06",
+   "section": 3,
+   "title": "Name every character: how two people's typing merges"
+  },
+  {
+   "slug": "storage-compute",
+   "scene": "scenes/storage_compute.py:StorageCompute",
+   "lesson": "found-05",
+   "section": 2,
+   "title": "Where the payments live: storage apart from compute, and six copies in three zones"
+  },
+  {
+   "slug": "threads-context-switch",
+   "scene": "scenes/threads_context_switch.py:ThreadsContextSwitch",
+   "lesson": "os-03",
+   "section": 4,
+   "title": "Virtual threads: ten thousand waits on a few OS threads"
+  },
+  {
+   "slug": "cpu-scheduling",
+   "scene": "scenes/cpu_scheduling.py:CpuScheduling",
+   "lesson": "os-04",
+   "section": 1,
+   "title": "Nice values and weights: less CPU, never none"
+  },
+  {
+   "slug": "futex-deadlock",
+   "scene": "scenes/futex_deadlock.py:FutexDeadlock",
+   "lesson": "os-05",
+   "section": 1,
+   "title": "A futex: the lock that asks the kernel only when someone waits"
+  },
+  {
+   "slug": "slotted-pages",
+   "scene": "scenes/slotted_pages.py:SlottedPages",
+   "lesson": "store-02",
+   "section": 1,
+   "title": "Rows move inside a page, and the slot number stays"
+  },
+  {
+   "slug": "graph-records",
+   "scene": "scenes/graph_records.py:GraphRecords",
+   "lesson": "store-13",
+   "section": 0,
+   "title": "A thousand times bigger, no slower: how Neo4j follows a link by multiplying"
+  },
+  {
+   "slug": "distributed-commit",
+   "scene": "scenes/distributed_commit.py:DistributedCommit",
+   "lesson": "cons-06",
+   "section": 3,
+   "title": "The reader who isn't sure: clocks that disagree, and a read that restarts"
+  },
+  {
+   "slug": "cdc-outbox",
+   "scene": "scenes/cdc_outbox.py:CdcOutbox",
+   "lesson": "stream-02",
+   "section": 3,
+   "title": "Save it and say it, together: the transactional outbox"
+  },
+  {
+   "slug": "encodings",
+   "scene": "scenes/encodings.py:Encodings",
+   "lesson": "enc-01",
+   "section": 2,
+   "title": "Seventeen off, and no warning: how JSON lost a payment"
+  },
+  {
+   "slug": "grpc-deadlines",
+   "scene": "scenes/grpc_deadlines.py:GrpcDeadlines",
+   "lesson": "enc-04",
+   "section": 2,
+   "title": "How long should a call wait? A deadline down the call chain"
+  },
+  {
+   "slug": "hive-partitions",
+   "scene": "scenes/hive_partitions.py:HivePartitions",
+   "lesson": "batch-04",
+   "section": 1,
+   "title": "One shelf per day: how a folder name lets a query skip the rest"
+  },
+  {
+   "slug": "recursive-cte",
+   "scene": "scenes/recursive_cte.py:RecursiveCte",
+   "lesson": "model-07",
+   "section": 1,
+   "title": "Round after round of phone calls"
+  },
+  {
+   "slug": "byzantine",
+   "scene": "scenes/byzantine.py:Byzantine",
+   "lesson": "dist-07",
+   "section": 3,
+   "title": "Two honest against one liar isn't enough: why one liar takes four"
+  },
+  {
+   "slug": "share-groups",
+   "scene": "scenes/share_groups.py:ShareGroups",
+   "lesson": "msg-11",
+   "section": 1,
+   "title": "A lock on every slip"
+  },
+  {
+   "slug": "point-in-time",
+   "scene": "scenes/point_in_time.py:PointInTime",
+   "lesson": "batch-14",
+   "section": 1,
+   "title": "98% on paper, 62% at the till"
+  },
+  {
+   "slug": "redis-encodings",
+   "scene": "scenes/redis_encodings.py:RedisEncodings",
+   "lesson": "cache-03",
+   "section": 1,
+   "title": "One more shop, eight times the memory"
+  }
+ ]
+}
