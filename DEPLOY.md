@@ -40,6 +40,25 @@ npx wrangler deploy
 
 `wrangler login` opens a browser to approve access once. `wrangler deploy` prints the site's URL at the end.
 
+## Option D: Netlify
+
+`netlify.toml` publishes `dist/`, a copy of `web/` without the MP4s. `netlify/edge-functions/video.js`
+does what `site/worker.js` does on Cloudflare: it proxies `/video/*.mp4` from the GitHub release and
+answers range requests with `Content-Type: video/mp4`, so Safari plays them. Posters and captions stay
+in the deploy. That keeps a deploy at about 30 MB instead of 2.3 GB, and video bandwidth goes to GitHub
+rather than to Netlify.
+
+1. On netlify.com: **Add new site** → **Import an existing project** → GitHub → pick this repo.
+   Netlify reads `netlify.toml` (build `node tools/netlify-publish.mjs`, publish `dist`), so accept what
+   it fills in and deploy.
+2. `web/_headers` is used as is for the cache and security headers.
+3. From a terminal, the same thing: `npx netlify deploy --prod`.
+
+To check the publish step locally, run `node tools/netlify-publish.mjs` and look in `dist/` (git-ignored).
+If you would rather serve the videos from Netlify's own CDN, set `publish = "web"` in `netlify.toml` and
+delete the `[[edge_functions]]` block and `netlify/edge-functions/`; each deploy then uploads the MP4s
+and video traffic counts against the plan's bandwidth.
+
 ## Changing the course later
 
 1. Edit lessons in `content/lessons/<id>.json` (or the site in `site/`).

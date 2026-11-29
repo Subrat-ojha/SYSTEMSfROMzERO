@@ -1,0 +1,12 @@
+# Netlify deploy of the same static site that wrangler.jsonc ships to Cloudflare.
+# web/ is committed already built, so there is nothing to compile: the build command only
+# copies it to dist/ without the MP4s, which are proxied from the GitHub release by
+# netlify/edge-functions/video.js. Headers come from web/_headers, which Netlify reads as is.
+
+[build]
+  command = "node tools/netlify-publish.mjs"
+  publish = "dist"
+
+[[edge_functions]]
+  path = "/video/*"
+  function = "video"

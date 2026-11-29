@@ -1,0 +1,2 @@
+# Netlify publish directory, rebuilt by tools/netlify-publish.mjs
+dist/
